@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/hazards/phase_wall.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(34, 138)
+
+[node name="PhaseWall" type="Area2D"]
+script = ExtResource("1")
+monitoring = true
+monitorable = true
+collision_layer = 16
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+
+[node name="Body" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-17, -69, 17, -69, 17, 69, -17, 69)
+color = Color(0.350000024, 1, 0.579999983, 0.850000024)
+
+[node name="Edge" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-17, -69, -11, -69, -11, 69, -17, 69)
+color = Color(1, 1, 1, 0.75)

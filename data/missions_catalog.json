@@ -1,0 +1,56 @@
+{
+  "daily": [
+    {
+      "id": "daily_no_death",
+      "label": "Complete 3 levels with zero deaths",
+      "target": 3
+    },
+    {
+      "id": "daily_speed",
+      "label": "Beat 2 levels under par time",
+      "target": 2
+    },
+    {
+      "id": "daily_fire",
+      "label": "Complete 4 levels as Fire Core",
+      "target": 4
+    },
+    {
+      "id": "daily_energy",
+      "label": "Collect 30 hoops",
+      "target": 30
+    },
+    {
+      "id": "daily_precision",
+      "label": "Reach combo streak 10+ twice",
+      "target": 2
+    }
+  ],
+  "global": [
+    {
+      "id": "complete_levels",
+      "label": "Complete levels",
+      "target": 100
+    },
+    {
+      "id": "perfect_runs",
+      "label": "Perfect clears",
+      "target": 40
+    },
+    {
+      "id": "collect_hoops",
+      "label": "Collect hoops",
+      "target": 2000
+    },
+    {
+      "id": "combo_chain",
+      "label": "Combo chain goals",
+      "target": 120
+    },
+    {
+      "id": "total_deaths",
+      "label": "Learn from failures",
+      "target": 500
+    }
+  ]
+}
