@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=3 uid="uid://hoop_collectible"]
+
+[ext_resource type="Script" path="res://scripts/gameplay/hoop_collectible.gd" id="1"]
+
+[sub_resource type="PlaceholderTexture2D" id="1"]
+size = Vector2(64, 64)
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 20.0
+
+[node name="HoopCollectible" type="Area2D"]
+script = ExtResource("1")
+monitoring = true
+monitorable = true
+collision_layer = 16
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("2")
+
+[node name="Ring" type="Line2D" parent="."]
+width = 4.0
+default_color = Color(0.33, 1, 0.8, 0.95)
+texture_mode = 0
+
+[node name="Pulse" type="PointLight2D" parent="."]
+color = Color(0.3, 0.95, 0.75, 0.8)
+energy = 1.1
+texture = SubResource("1")
+texture_scale = 0.7
+
+[node name="CollectSFX" type="AudioStreamPlayer2D" parent="."]
+volume_db = -5.5
