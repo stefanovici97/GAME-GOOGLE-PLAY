@@ -1,67 +1,60 @@
-# BOUNCE LEGACY (Godot 4 Foundation)
+# BOUNCE LEGACY - Unity URP Project
 
-Premium, physics-based precision platformer foundation for mobile/desktop, themed around elemental energy cores.
+Bounce Legacy is a physics-driven 2D precision platformer built as a Unity project (URP + 2D + mobile-ready runtime scaffolding).
 
-## What is included
+## Current status
 
-- **Complete Godot project scaffold** (`project.godot`, scenes, scripts, autoload singletons)
-- **Core gameplay loop**
-  - spawn into level
-  - analyze hazards
-  - move with physics (tap/hold/swipe/double tap mapped controls)
-  - use core ability
-  - fail fast and restart
-- **Elemental cores**
-  - Water (elastic, impact absorbing, sticky micro-hold)
-  - Fire (aggressive acceleration, explosive jump release, sliding tendency)
-  - Energy (fast, low friction, unforgiving precision)
-- **Reactive hazards + systems**
-  - spikes, lasers, moving/collapsing platforms
-  - gravity zones, phase walls, rotating blades
-  - enemy spiders/chasers
-  - checkpoints and exit gates
-- **Visual reactivity**
-  - dynamic parallax-like neon background motion
-  - ambient particles/fog/waves
-  - combo glow amplification
-  - camera shake + near-death slow-mo cues
-- **Progression & retention scaffolding**
-  - 100 generated levels across 9 worlds
-  - missions/challenges metadata
-  - save/load progression
-  - skins catalog + unlock/equip/purchase (coins)
-  - ad + IAP service stubs
-  - leaderboard service stub
-- **UI flow**
-  - Main Menu
-  - Level Select
-  - Skins
-  - Settings
-  - In-game HUD
+- Unity project structure is fully in place (`Assets`, `Packages`, `ProjectSettings`).
+- Core gameplay foundation is implemented in C#:
+  - elemental core controller (Water / Fire / Energy)
+  - precision movement loop (jump charge, ability trigger, instant fail/restart cadence)
+  - hazard and checkpoint runtime systems
+  - level flow manager with restart + completion
+- Progression systems are implemented:
+  - 9 worlds and 100 generated levels
+  - level unlock progression, best times, perfect clears
+  - skins catalog + unlock/equip/purchase flow
+  - save/load JSON persistence
+- Audio pipeline is integrated:
+  - pooled SFX + looping music service
+  - runtime volume settings integration
+  - in-project WAV assets in `Assets/Resources/Audio`
+- Monetization/Google Play scaffolding is implemented:
+  - ad manager facade
+  - IAP product catalog and grant logic
+  - Google Play billing bridge seam
+  - Google Play Games bridge seam + local fallback leaderboard cache
+- Android player settings are configured for release baseline in Unity `ProjectSettings`.
 
-## Project structure
+## Project layout
 
-- `scripts/autoload/game_state.gd` – save data, progression, settings, currencies
-- `scripts/data/level_catalog.gd` – 9 worlds and 100-level procedural layout data
-- `scripts/core/` – player movement/physics and core visual behavior
-- `scripts/gameplay/` – runtime scene assembly, HUD, camera, pickups/platforms
-- `scripts/hazards/` – all hazard logic
-- `scripts/enemies/` – spider/chaser AI
-- `scripts/environment/` – reactive visual background layer
-- `scripts/services/` – ad/iap/leaderboard integration points
-- `scripts/ui/` – menu/level/skins/settings screens
-- `scenes/` – all corresponding `.tscn` scene assets
-- `data/missions_catalog.json` – mission/challenge pool definitions (daily/weekly/seasonal)
+- `Assets/Scripts/Data` - game data models
+- `Assets/Scripts/Systems` - state, level catalog, bootstrap
+- `Assets/Scripts/Gameplay` - player + scene flow + pickups
+- `Assets/Scripts/Hazards` - hazard, checkpoint, exit logic
+- `Assets/Scripts/UI` - main menu, level select, skins, settings, HUD
+- `Assets/Scripts/Audio` - global audio service
+- `Assets/Scripts/Monetization` - ads, IAP, leaderboard and Play bridge seams
+- `Assets/Scenes` - Bootstrap, MainMenu, Game
+- `Assets/Resources/Audio` - runtime-loaded WAV assets
+- `ProjectSettings` - Unity project/build/player/input settings
+- `Packages` - Unity package manifest and lock file
 
-## Input defaults
+## Input mapping (legacy Input Manager)
 
-- `jump`: Space / left mouse (tap/hold)
-- `ui_left` / `ui_right`: A/D + arrow keys
-- `ability`: E
-- `core_switch`: Q
-- `swipe_left` / `swipe_right`: A/D fallback impulse mapping
+- `Horizontal`: A/D, Left/Right arrows
+- `Jump`: Space, Mouse 0
+- `Ability`: E, Mouse 1
+- `CoreSwitch`: Q
 
-## Notes
+## Build notes
 
-- This repository is a **full gameplay foundation**, designed to be extended with final art/audio assets and store SDK integrations.
-- Google Play billing/ads/leaderboard integrations are represented with service stubs and clear hook points.
+1. Open with Unity `2022.3.55f1` (or compatible 2022.3 LTS).
+2. Verify scenes in Build Settings:
+   - `Assets/Scenes/Bootstrap.unity`
+   - `Assets/Scenes/MainMenu.unity`
+   - `Assets/Scenes/Game.unity`
+3. Configure Android signing and final identifiers in Player Settings.
+4. Build Android App Bundle (AAB) for Google Play.
+
+See `docs/UNITY_GOOGLE_PLAY_RELEASE.md` for the full release checklist.

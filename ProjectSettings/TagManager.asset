@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Player
+  - Hazard
+  - Collectible
+  - Checkpoint
+  - Exit
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Water
+  - UI
+  - Player
+  - Hazard
+  - Collectible
+  - Environment
+  - Gameplay
+  - Layer10
+  - Layer11
+  - Layer12
+  - Layer13
+  - Layer14
+  - Layer15
+  - Layer16
+  - Layer17
+  - Layer18
+  - Layer19
+  - Layer20
+  - Layer21
+  - Layer22
+  - Layer23
+  - Layer24
+  - Layer25
+  - Layer26
+  - Layer27
+  - Layer28
+  - Layer29
+  - Layer30
+  - Layer31
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 200145913
+    locked: 0
+  - name: Gameplay
+    uniqueID: 200145914
+    locked: 0
+  - name: Foreground
+    uniqueID: 200145915
+    locked: 0
+  - name: UI
+    uniqueID: 200145916
+    locked: 0

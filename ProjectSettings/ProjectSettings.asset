@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 29
+  productGUID: 6bc6d03b1e2f47b8a10ef429836e5c2f
+  companyName: Bounce Legacy Studio
+  productName: Bounce Legacy
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  m_SplashScreenOverlayOpacity: 1
+  m_SplashScreenAnimation: 1
+  m_SplashScreenLogoStyle: 1
+  m_ShowUnitySplashScreen: 0
+  m_AndroidTargetArchitectures: 2
+  AndroidMinSdkVersion: 23
+  AndroidTargetSdkVersion: 0
+  applicationIdentifier:
+    Android: com.bouncelegacy.game
+    Standalone: com.bouncelegacy.game
+  bundleVersion: 1.0.0
+  AndroidBundleVersionCode: 1
+  m_UseCustomKeystore: 0
+  AndroidUseAPKExpansionFiles: 0
+  stripEngineCode: 1
+  managedStrippingLevel: 1
+  scriptingBackend:
+    Android: 1
+  il2cppCodeGeneration:
+    Android: 0
+  gcIncremental: 1
+  runInBackground: 1
+  muteOtherAudioSources: 0
+  submitAnalytics: 0
+  usePlayerLog: 1
+--- !u!1045 &2
+QualitySettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 5
+  m_CurrentQuality: 2
+  m_QualitySettings:
+  - serializedVersion: 2
+    name: Low
+    pixelLightCount: 0
+    shadows: 0
+    antiAliasing: 0
+    softParticles: 0
+  - serializedVersion: 2
+    name: Medium
+    pixelLightCount: 1
+    shadows: 1
+    antiAliasing: 0
+    softParticles: 1
+  - serializedVersion: 2
+    name: High
+    pixelLightCount: 2
+    shadows: 2
+    antiAliasing: 2
+    softParticles: 1

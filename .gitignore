@@ -1,9 +1,58 @@
+# Godot legacy
 .godot/
 .import/
-export_presets.cfg
 *.translation
+user://
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+Assets/AssetStoreTools*
+Assets/**/Editor/AssetStoreTools*
+
+# Addressables
+Assets/AddressableAssetsData/*/*.bin*
+
+# Visual Studio / Rider
+*.csproj
+*.unityproj
+*.sln
+*.suo
 *.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Build artifacts
+*.apk
+*.aab
+*.ap_*
+*.keystore
+*.jks
+*.key
+*.bundle
+*.ipa
+*.xcarchive
+*.log
+
+# OS/editor
 *.swp
 *.swo
-*.log
-user://
+.DS_Store
+Thumbs.db
